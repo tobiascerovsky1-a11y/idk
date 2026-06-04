@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<title>Môj web</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+nav {
+    background: #222;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    display: none;
+    padding: 40px;
+}
+
+.active {
+    display: block;
+}
+</style>
+</head>
+<body>
+
+<!-- MENU -->
+<nav>
+<a href="#" onclick="show('home')">Domov</a>
+<a href="#" onclick="show('about')">O nás</a>
+<a href="#" onclick="show('contact')">Kontakt</a>
+</nav>
+
+<!-- DOMOV -->
+<section id="home" class="active">
+<h1>Domov</h1>
+<p>Vitaj na mojej stránke.</p>
+<p>Toto je jednoduchý web s menu.</p>
+</section>
+
+<!-- O NÁS -->
+<section id="about">
+<h1>O nás</h1>
+<p>Sme študenti a učíme sa HTML a JavaScript.</p>
+<p>Učíme sa robiť webové stránky.</p>
+</section>
+
+<!-- KONTAKT -->
+<section id="contact">
+<h1>Kontakt</h1>
+<p>Email: student@example.com</p>
+<p>Telefón: +421 900 123 456</p>
+</section>
+
+<script>
+function show(page) {
+    let sections = document.querySelectorAll("section");
+    sections.forEach(s => s.classList.remove("active"));
+
+    document.getElementById(page).classList.add("active");
+}
+</script>
+
+</body>
+</html>
